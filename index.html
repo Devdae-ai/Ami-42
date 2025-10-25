@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Amorous</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #000;
+  color: white;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: radial-gradient(circle at 20% 20%, #1a0000, #000);
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: url('https://i.pinimg.com/originals/4c/b4/29/4cb4290f3bb50bc73347bb8f29bad7cb.gif') center/cover no-repeat;
+  opacity: 0.35;
+  z-index: 0;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 100%; height: 100%;
+  top: 0; left: 0;
+  background: radial-gradient(circle, rgba(255,0,0,0.15), transparent 70%);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 1.5rem;
+  animation: fadeIn 2s ease-out;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  color: #fff;
+  text-shadow: 0 0 25px rgba(255, 60, 60, 0.7);
+  margin-bottom: 0.8rem;
+}
+
+.hero p {
+  font-size: 1rem;
+  color: #ffcccc;
+  line-height: 1.6;
+  letter-spacing: 0.6px;
+}
+
+/* ===== Scroll Arrow ===== */
+.scroll-down {
+  position: absolute;
+  bottom: 35px;
+  font-size: 1.8rem;
+  color: white;
+  z-index: 3;
+  cursor: pointer;
+  animation: bounce 2s infinite;
+}
+
+.scroll-down:hover {
+  color: #ff4a4a;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(10px); }
+  60% { transform: translateY(5px); }
+}
+
+/* ===== Letter Section ===== */
+.letter {
+  position: relative;
+  background: linear-gradient(to bottom, #0d0000, #1a0000, #000);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 1.3rem 5rem;
+  gap: 2.5rem;
+}
+
+.gif-box img {
+  width: 85%;
+  max-width: 280px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 60, 60, 0.4);
+  transition: transform 1s ease;
+}
+
+.gif-box img:hover {
+  transform: scale(1.04);
+}
+
+.text-box {
+  width: 100%;
+  max-width: 95%;
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  padding: 1.6rem;
+  line-height: 1.7;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 30px rgba(255,70,70,0.15);
+  animation: fadeUp 1.2s ease-out;
+}
+
+.text-box h2 {
+  font-family: 'Playfair Display', serif;
+  color: #ff6b6b;
+  text-align: center;
+  margin-bottom: 1.2rem;
+  text-shadow: 0 0 15px rgba(255,80,80,0.5);
+  font-size: 1.8rem;
+}
+
+.text-box p {
+  color: #ffecec;
+  margin-bottom: 1.1rem;
+  text-align: justify;
+  font-size: 0.95rem;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.8rem;
+  color: #ffb3b3;
+  background: linear-gradient(to top, #1a0000, transparent);
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Ultra Small Screens ===== */
+@media (max-width: 480px) {
+  .hero h1 { font-size: 2.2rem; }
+  .hero p { font-size: 0.9rem; }
+  .scroll-down { bottom: 25px; font-size: 1.6rem; }
+  .text-box p { font-size: 0.9rem; line-height: 1.6; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Amorous</h1>
+    <p>Amorous nature shines through in every gesture — gentle, sincere, and full of passion.</p>
+  </div>
+  <a href="#letter" class="scroll-down">↓</a>
+</section>
+
+<!-- Letter Section -->
+<section class="letter" id="letter">
+  <div class="gif-box">
+    <img src="https://i.pinimg.com/originals/4b/ff/73/4bff73f3e07450e50c8ea9658f23dd84.gif" alt="Animated visual">
+  </div>
+
+  <div class="text-box">
+    <h2>Ami — 42 </h2>
+    <p>There is something fearless about her. She moves through life with quiet strength, never needing to prove her worth yet always showing it. Every choice feels deliberate, as if she knows who she is and what she deserves.</p>
+
+    <p>Everything about her feels ethereal yet grounded. She’s graceful without trying, composed even in uncertainty — elegant and powerful. Her presence commands attention not through noise, but through calm conviction.</p>
+
+    <p>She radiates passion. You see it in her eyes, her work, and her silence. She embodies the color red — warmth, courage, intensity. Red isn’t chaos for her; it’s purpose. It’s drive. It’s love in motion.</p>
+
+    <p>What I admire most is how she shows up for herself. She works hard not for validation, but belief — the kind that glows from within. Watching her strive reminds me that self-respect is one of the purest forms of beauty.</p>
+
+    <p>I want things to work out for her — not because she needs saving, but because she’s built herself from persistence and hope. She deserves everything she dreams of, and more.</p>
+
+    <p>She looks like what peace must sound like — like the soft hum flowers make when the sun hits their petals.</p>
+  </div>
+</section>
+
+<footer>
+  <p>— Made with warmth and red —</p>
+</footer>
+
+</body>
+</html>
